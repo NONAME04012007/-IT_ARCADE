@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "IT ARCADE (JavaFX)",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "ITArcadeApp",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "--module-path C:/Users/HP/Downloads/javafx-sdk-27/lib --add-modules javafx.controls,javafx.fxml,javafx.media,javafx.graphics"
+        }
+    ]
+}

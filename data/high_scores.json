@@ -1,0 +1,36 @@
+{
+  "levels": {
+    "bug_hunter": {
+      "1": 150
+    },
+    "code_runner": {
+      "1": 640,
+      "2": 825,
+      "3": 1175
+    },
+    "digital_shield": {},
+    "hardware_hero": {
+      "1": 140,
+      "2": 550,
+      "3": 200,
+      "4": 200,
+      "5": 660
+    },
+    "it_word_rain": {
+      "1": 977,
+      "2": 1939
+    },
+    "java_debugger": {},
+    "packet_delivery": {
+      "1": 550
+    },
+    "password_master": {
+      "1": 330,
+      "2": 360
+    },
+    "phishing_detective": {
+      "1": 425
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,132 @@
+{
+  "completed_games": [
+    "hardware_hero"
+  ],
+  "completed_levels": {
+    "bug_hunter": [
+      1
+    ],
+    "code_runner": [
+      1,
+      2,
+      3
+    ],
+    "digital_shield": [],
+    "hardware_hero": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "it_word_rain": [
+      1,
+      2
+    ],
+    "java_debugger": [],
+    "packet_delivery": [
+      1
+    ],
+    "password_master": [
+      1,
+      2
+    ],
+    "phishing_detective": [
+      1
+    ]
+  },
+  "created": "2026-11-21",
+  "difficulty": {
+    "bug_hunter": 0,
+    "code_runner": 0,
+    "digital_shield": 0,
+    "hardware_hero": 0,
+    "it_word_rain": 2,
+    "java_debugger": 2,
+    "packet_delivery": 0,
+    "password_master": 0,
+    "phishing_detective": 2
+  },
+  "games_played": 172,
+  "name": "PLAYER",
+  "play_time_seconds": 1616.4867066,
+  "played_games": [
+    "bug_hunter",
+    "phishing_detective",
+    "hardware_hero",
+    "password_master",
+    "digital_shield",
+    "packet_delivery",
+    "java_debugger",
+    "it_word_rain",
+    "code_runner"
+  ],
+  "stats": {
+    "bug_hunter": {
+      "correct": 57,
+      "hints": 0,
+      "incorrect": 44,
+      "runs": 40
+    },
+    "code_runner": {
+      "correct": 124,
+      "hints": 0,
+      "incorrect": 14,
+      "runs": 13
+    },
+    "digital_shield": {
+      "correct": 0,
+      "hints": 0,
+      "incorrect": 0,
+      "runs": 10
+    },
+    "hardware_hero": {
+      "correct": 22,
+      "hints": 1,
+      "incorrect": 16,
+      "runs": 11
+    },
+    "it_word_rain": {
+      "correct": 37,
+      "hints": 0,
+      "incorrect": 122,
+      "runs": 15
+    },
+    "java_debugger": {
+      "correct": 0,
+      "hints": 0,
+      "incorrect": 0,
+      "runs": 33
+    },
+    "packet_delivery": {
+      "correct": 6,
+      "hints": 0,
+      "incorrect": 0,
+      "runs": 17
+    },
+    "password_master": {
+      "correct": 11,
+      "hints": 1,
+      "incorrect": 11,
+      "runs": 21
+    },
+    "phishing_detective": {
+      "correct": 6,
+      "hints": 0,
+      "incorrect": 1,
+      "runs": 12
+    }
+  },
+  "unlocked_levels": {
+    "bug_hunter": 2,
+    "code_runner": 4,
+    "digital_shield": 1,
+    "hardware_hero": 5,
+    "it_word_rain": 3,
+    "java_debugger": 1,
+    "packet_delivery": 2,
+    "password_master": 3,
+    "phishing_detective": 2
+  },
+  "version": 1
+}

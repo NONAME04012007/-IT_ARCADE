@@ -1,0 +1,5 @@
+target/
+/backend-data/
+/data/accounts.properties
+/data/accounts/
+/data/installation.id
